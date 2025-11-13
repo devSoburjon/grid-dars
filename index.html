@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Gallery</title>
+    <link rel="stylesheet" href="grid.css">
+
+<body>
+    <div class="ota">
+        <div class="umumiy logo">devSobirjon</div>
+        <div class="umumiy menu">
+            <div class="menu_div">
+                <h2 class="menu_h2">MENU</h2>
+            </div>
+            <a href="#" class="link1">HOME</a>
+            <a href="#" class="link1">PROJECT</a>
+            <a href="#" class="link1">ABOUT ME</a>
+            <a href="#" class="link1">CONTACTS</a>
+            <a href="#" class="link1">LOGIN</a>
+        </div>
+        <div class="umumiy content">
+            <div class="ichindaki_katak">
+                <img src="hp.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>HP LAPTOP 15</h3>
+                    <p>Intel core: i5-1135G7</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="l.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>Legion Laptop</h3>
+                    <p>Intel core: i3-12111</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="lenove.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>Laptop Lenove</h3>
+                    <p>Intel core: i5-1335U</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="m.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>Aspire Laptop</h3>
+                    <p>Intel core: CALERON</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="n.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>Asus VivoBook</h3>
+                    <p>intel core: i5-13420H</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="no.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>Laptop Acer</h3>
+                    <p>Intel core: i5-1335U</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="rtx.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>HP x360</h3>
+                    <p>RYZEN 7 5850U</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="v.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>Vivtus Laptop</h3>
+                    <p>intel core: i7-13420H</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="gg — копия.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>Acer Laptop</h3>
+                    <p>Intel core: i5-1335H</p>
+                </div>
+            </div>
+            <div class="ichindaki_katak">
+                <img src="New-HP-15-Laptop1.png" alt="Gallery Image">
+                <div class="overlay">
+                    <h3>HP Laptop</h3>
+                    <p>Intel core: i5-1335U</p>
+                </div>
+            </div>
+        </div>
+        <div class="umumiy footer">&copy; 2025 devSobirjon</div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.link1').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                console.log('Navigating to:', this.textContent);
+            });
+        });
+
+        document.querySelectorAll('.ichindaki_katak').forEach(item => {
+            item.addEventListener('click', function() {
+                console.log('Image clicked');
+            });
+        });
+    </script>
+</body>
+
+</html>
